@@ -2,6 +2,8 @@
 
 An outbound AI voice agent that qualifies travel leads for LetsGo Travel in natural Hinglish. Built on HoomanLabs API, triggered via n8n, and backed by Google Sheets as the CRM.
 
+LetsGo CRM - Leads
+https://docs.google.com/spreadsheets/d/14HB-PDQfAlTY0-0G0bWNhp6M-0IdSMJJIt3pJG0Kj3I/edit?gid=723742622#gid=723742622
 ---
 
 ## What It Does
